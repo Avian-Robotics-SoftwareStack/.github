@@ -10,7 +10,19 @@ These files are used by default for all repositories within the organization tha
 
 ## Pull Request Template
 
-All PR types (features, tasks, bugfixes, hotfixes, and `develop → main`/`master` deployments) share a single lightweight template in `.github/pull_request_template.md` so contributors never have to switch templates in the GitHub UI.
+All PR types share a single lightweight template in `.github/pull_request_template.md` so contributors never have to switch templates in the GitHub UI.
 
-- For production release / promotion PRs (`develop → main` or `master`), prefix the title with `[deploy]`, list included PRs under **Related Issues / PRs**, and fill in **Rollout & Rollback**.
-- When opening PRs via `gh pr create` or coding agents (Codex, Claude Code, Cursor), follow the same sections: **Summary**, **Verification** (including any unverified areas or limitations), **Rollout & Rollback** (if applicable), and **Related Issues / PRs**.
+### Title Format
+
+Prefix PR titles with `[tag] Short description`:
+
+- `[feat]` — New feature or enhancement
+- `[bugfix]` — Bug fix
+- `[hotfix]` — Urgent production fix
+- `[deploy]` — Release / promotion PR (e.g. `develop → main` or `master`)
+- `[task]` — Refactor, tooling, chore, or maintenance
+- `[docs]` — Documentation-only change
+
+### CLI & AI-Assisted PRs
+
+When opening PRs via `gh pr create` or coding agents (Codex, Claude Code, Cursor), use the same `[tag]` title prefix and sections: **Summary**, **Verification** (including any unverified areas or limitations), **Rollout & Rollback** (if applicable), **Related Issues / PRs**, and **Checklist**.
