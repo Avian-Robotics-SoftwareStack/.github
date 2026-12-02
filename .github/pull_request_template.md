@@ -10,7 +10,7 @@
 
 ## Rollout & Rollback
 
-<!-- Optional — delete if none. Note deploy ordering (companion repos), env vars/secrets, migrations, manual pre/post-merge steps, breaking changes, and how to roll back safely for [deploy] or [hotfix] PRs. -->
+<!-- Optional — delete if standard merge + revert is sufficient. Keep brief: only note non-standard steps or caveats (cross-repo deploy ordering, env vars/secrets, migrations, manual pre/post-merge steps, breaking changes, or non-trivial rollback). Skip routine merge and unchanged CI/CD steps. -->
 
 ## Related Issues / PRs
 

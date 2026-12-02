@@ -25,4 +25,4 @@ Prefix PR titles with `[tag] Short description`:
 
 ### CLI & AI-Assisted PRs
 
-When opening PRs via `gh pr create` or coding agents (Codex, Claude Code, Cursor), use the same `[tag]` title prefix and sections: **Summary**, **Verification** (including any unverified areas or limitations), **Rollout & Rollback** (if applicable), **Related Issues / PRs**, and **Checklist**.
+When opening PRs via `gh pr create` or coding agents (Codex, Claude Code, Cursor), use the same `[tag]` title prefix and sections: **Summary**, **Verification** (including any unverified areas or limitations), **Rollout & Rollback** (only for non-standard steps/caveats; omit when standard merge + revert is sufficient), **Related Issues / PRs**, and **Checklist**.
