@@ -1,42 +1,27 @@
-# Deployment: dev → prod
-
-<!-- Make sure to adjust the title of the PR to '[deploy] short description' -->
+<!-- Production release / promotion PR (e.g. develop → main or develop → master). Suggested title: [deploy] short description -->
 
 ## Summary
 
-<!-- What is being deployed and why? Provide a clear, concise explanation. -->
+<!-- What is shipping to production and why? -->
 
-## Related Issues/PRs
+## Included PRs / Changes
 
-<!-- Add links to any related issues or pull requests here -->
+<!-- List the PRs, commits, or companion releases included in this deployment (e.g. - #123, org/repo#456). -->
 
-- Closes #<issue-number>
+## Verification
 
+<!-- Link staging/develop CI or deployment runs and note what was validated. Explicitly note any pending hardware or post-deploy checks. -->
 
-## Checklist
+## Rollout Plan
 
-<!-- Make sure to follow this checklist and mark the tasks as done. -->
-
-- [ ] I have checked the changed files and made sure no unrelated components are touched.
-- [ ] I have reviewed the CI runs and they are all successful.
-- [ ] I have updated any necessary documentation.
-- [ ] I have tested these changes in the `develop` environment.
-
-
-## Deployment Plan
-
-<!-- Depending on the affected components, describe the required rollout-->
-
-1. Merge this PR from `develop` into `main`
-
-
-<!-- Uncomment this section if a rollback plan is appropriate -->
-
-<!--
+<!-- List deploy ordering (e.g. companion repos), env/secret changes, migrations, release tags, or manual pre/post-merge steps. Write "Standard merge and automated deploy" if none. -->
 
 ## Rollback Plan
 
-1.
-2.
+<!-- How to revert safely if production regresses (e.g. revert PR, pin previous release tag, restore env var). -->
 
--->
+## Checklist
+
+- [ ] Reviewed the diff to confirm only intended changes are included
+- [ ] Validated in `develop` / staging (with any unverified hardware or prod-only paths noted above)
+- [ ] Reviewed rollout dependencies, config changes, and rollback steps

@@ -1,63 +1,27 @@
-# Bug Fix/Hot Fix: fb → dev
+<!-- Use for production incidents, hotfixes, or complex bugfixes needing root-cause and rollback tracking. For routine fixes, the default PR template is sufficient. Suggested title: [hotfix] or [bugfix] short description -->
 
-<!-- Make sure to adjust the title of the PR to '[bugfix] short description' or '[hotfix] short description' -->
+## Problem & Root Cause
 
-## Summary
+<!-- What broke, what was the user/system impact, and what caused it? -->
 
-<!-- What bug is being fixed and why? Provide a clear, concise explanation. -->
+## Fix
 
-## Related Issues
+<!-- How does this change resolve the root cause? -->
 
-<!-- Add links to any related issues here -->
+## Verification
 
-- Fixes #<issue-number>
-- Related to #<issue-number>
+<!-- How was the bug reproduced and the fix verified? Include regression tests added and call out anything not verified (e.g. hardware/device). -->
 
-## Root Cause
+## Rollout & Rollback
 
-<!-- Describe what caused the bug and why it occurred -->
+<!-- Any pre/post-merge steps (config, env vars, deploy order) and how to roll back safely if needed. -->
 
-## Impact
+## Related Issues / PRs
 
-<!-- Describe the impact of this bug (e.g., user-facing, performance, security, data integrity) -->
-
-## Solution
-
-<!-- Describe how the bug was fixed -->
-
-## Key Changes
-
-<!-- List the key changes made in this PR -->
-
--
--
--
-
-## Testing
-
-<!-- Describe how this fix was tested and verified -->
-
-- [ ] Reproduced the bug before the fix
-- [ ] Verified the fix resolves the issue
-- [ ] Tested edge cases and related functionality
-- [ ] Regression testing completed
+<!-- Optional — e.g. Fixes #123, Reverts #456, or link to incident/PostHog/Linear item. -->
 
 ## Checklist
 
-<!-- Make sure to follow this checklist and mark the tasks as done. -->
-
-- [ ] My changes are covered by new or updated tests.
-- [ ] I have updated the documentation (if applicable).
-- [ ] I have considered the security and performance implications of my changes.
-- [ ] The CI pipeline is passing.
-- [ ] I have tested the fix in the appropriate environment (dev/staging).
-
-## Rollback Plan (if hotfix)
-
-<!-- For hotfixes, describe how to rollback if needed -->
-
-<!--
-1. 
-2. 
--->
-
+- [ ] Reproduced the issue and verified the fix (or added a regression test)
+- [ ] Self-reviewed the diff for scope, secrets, and unintended side effects
+- [ ] Considered security, performance, and data-integrity impact
